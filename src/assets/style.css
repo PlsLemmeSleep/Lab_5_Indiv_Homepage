@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal additional overrides copied from the landing project */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Keep scoped app-level defaults */
+#app { max-width: 1280px; margin: 0 auto; }
